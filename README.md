@@ -1,8 +1,8 @@
 # Hi, I'm voidseam
 
-I make plugins for Final Fantasy XIV, mods for Barotrauma, and small projects in C#.
+I make plugins, mods and other stuff.
 
-- [DressUpWFriends](https://github.com/voidseam/DressUpWFriends): dress up your friends, live.
-- [Repository Manager](https://github.com/voidseam/RepoCleaner): clean up the plugin repositories you no longer use.
+- [DressUpWFriends](https://github.com/voidseam/DressUpWFriends)
+- [Repository Manager](https://github.com/voidseam/RepoCleaner)
 
 Install my FFXIV plugins from [ulaslab](https://github.com/voidseam/ulaslab).
